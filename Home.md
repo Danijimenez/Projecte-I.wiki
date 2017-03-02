@@ -18,9 +18,8 @@ Raiden, that was developed by Seibu Kaihatsu in 1990, consist of eight vertical 
 Name: Manel Mourelo Montero
 
 GitHub account:
-Responsibility: 
 
-Quality Assurance
+Responsibility: Quality Assurance
 
 
  
