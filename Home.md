@@ -18,13 +18,16 @@ Raiden, that was developed by Seibu Kaihatsu in 1990, consist of eight vertical 
 Name: Manel Mourelo Montero
 
 GitHub account:
-Responsibility: Quality Assurance
+Responsibility: 
+
+Quality Assurance
 
 
  
 Name: Oscar Hernández Gómez
 
 GitHub account:
+
 Responsibility: Code
 
 
@@ -32,6 +35,7 @@ Responsibility: Code
 Name: Victor Agrisuelas Pascual
 
 GitHub account:
+
 Responsibility: Design
 
 
@@ -39,6 +43,7 @@ Responsibility: Design
 Name: Daniel Jiménez Kaddour
 
 GitHub account:
+
 Responsibility: Management
 
 
