@@ -9,7 +9,7 @@ Raiden, that was developed by Seibu Kaihatsu in 1990, consist of eight vertical 
 When the user defeat the 8th boss of the game, the user recieve a milion points every time that completes a loop. After that you will start the Stage 1, but now enemies shoot faster and they have more rapid rate.
 
 
-###Plot:### In the year 2090, the Earth has been attacked by aliens known as the Cranassians. During the invasion, the World Alliance Military is building a new aircraft based on a captured alien craft, the Raiden Supersonic Attack Fighter.
+###Plot: In the year 2090, the Earth has been attacked by aliens known as the Cranassians. During the invasion, the World Alliance Military is building a new aircraft based on a captured alien craft, the Raiden Supersonic Attack Fighter.
 
  ![Raiden2](https://github.com/Danijimenez/Projecte-I/blob/master/RaidenInGame.jpg)
 
