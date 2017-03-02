@@ -16,28 +16,24 @@ Raiden, that was
 
  
 Name: Manel Mourelo Montero
-
 GitHub account:
 Responsibility: Quality Assurance
 
 
  
 Name: Oscar Hernández Gómez
-
 GitHub account:
-Responsibility: Programmer
+Responsibility: Code
 
 
  
 Name: Victor Agrisuelas Pascual
-
 GitHub account:
-Responsibility: Designer
+Responsibility: Design
 
 
 
 Name: Daniel Jiménez Kaddour
-
 GitHub account:
 Responsibility: Management
 
