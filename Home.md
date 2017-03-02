@@ -10,7 +10,7 @@ When the user defeat the 8th boss of the game, the user recieve a milion points 
 
 
 ###Plot:###
-In the year 2090, the Earth has been attacked by aliens known as the Cranassians. During the invasion, the World Alliance Military is building a new aircraft based on a captured alien craft, the Raiden Supersonic Attack Fighter.
+In the year 2090, the Earth is being attacked by aliens known as the Cranassians. During the invasion, the World Alliance Military is building a new aircraft based on a captured alien craft, the Raiden Supersonic Attack Fighter.
 
  ![Raiden2](https://github.com/Danijimenez/Projecte-I/blob/master/RaidenInGame.jpg)
 
