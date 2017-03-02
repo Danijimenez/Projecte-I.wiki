@@ -15,41 +15,33 @@
  
 Name: Manel Mourelo Montero
 
+GitHub account:
 
- GitHub account:
-
-
- Responsibility: Quality Assurance
+Responsibility: Quality Assurance
 
 
  
 Name: Oscar Hernández Gómez
 
+GitHub account:
 
- GitHub account:
-
-
- Responsibility: Programmer
+Responsibility: Programmer
 
 
  
 Name: Victor Agrisuelas Pascual
 
+GitHub account:
 
- GitHub account:
-
-
- Responsibility: Designer
+Responsibility: Designer
 
 
 
  Name: Daniel Jiménez Kaddour
 
+GitHub account:
 
- GitHub account:
-
-
- Responsibility: Management
+Responsibility: Management
 
 
 #Index#
