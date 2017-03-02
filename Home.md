@@ -4,7 +4,7 @@
 
 
 
-Raiden, that was developed by Seibu Kaihatsu in 1990, consist of eight vertical scrolling missions where the player controls the Raiden craft
+Raiden, that was developed by Seibu Kaihatsu in 1990, consist of eight vertical scrolling missions where the player controls the Raiden craft destroying the enemies. There are powerups like bombs and missiles as well as medals
 
 
 
