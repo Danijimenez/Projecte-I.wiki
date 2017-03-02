@@ -12,39 +12,55 @@
 
 #Members of the Group:#
 
--Name: Manel Mourelo Montero
--GitHub account:
--Responsibility: Quality Assurance
+- Name: Manel Mourelo Montero
 
 
--Name: Oscar Hernández Gómez
--GitHub account:
--Responsibility: Programmer
+- GitHub account:
 
 
--Name: Victor Agrisuelas Pascual
--GitHub account:
--Responsibility: Designer
+- Responsibility: Quality Assurance
 
 
--Name: Daniel Jiménez Kaddour
--GitHub account:
--Responsibility: Management
+- Name: Oscar Hernández Gómez
+
+
+- GitHub account:
+
+
+- Responsibility: Programmer
+
+
+- Name: Victor Agrisuelas Pascual
+
+
+- GitHub account:
+
+
+- Responsibility: Designer
+
+
+- Name: Daniel Jiménez Kaddour
+
+
+- GitHub account:
+
+
+- Responsibility: Management
 
 
 #Index#
 
-·General Analysis
+· General Analysis
 
 
-·Design
+· Design
 
 
-·UI
+· UI
 
 
-·Audio
+· Audio
 
 
-·Art
+· Art
 
