@@ -1,5 +1,38 @@
-Welcome to the Projecte-I wiki!
+#Game Title#
 
-Link to [feature map](Pagina2)
+![]
 
-![](https://github.com/Danijimenez/Projecte-I/blob/master/Unicornio2.jpg)
+
+
+
+
+
+
+
+
+#Members of the Group:#
+
+-Name: Manel Mourelo Montero
+-GitHub account:
+-Responsibility: Quality Assurance
+
+-Name: Oscar Hernández Gómez
+-GitHub account:
+-Responsibility: Programmer
+
+-Name: Victor Agrisuelas Pascual
+-GitHub account:
+-Responsibility: Designer
+
+-Name: Daniel Jiménez Kaddour
+-GitHub account:
+-Responsibility: Management
+
+#Index#
+
+·General Analysis
+·Design
+·UI
+·Audio
+·Art
+
