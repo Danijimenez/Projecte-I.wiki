@@ -31,25 +31,25 @@ Manel Mourelo Montero
  
 Oscar Hernández Gómez
 
-GitHub account:
+* GitHub account:
 
-Responsibility: Code.
+* Responsibility: Code.
 
 
  
 Victor Agrisuelas Pascual
 
-GitHub account:
+* GitHub account:
 
-Responsibility: Design.
+* Responsibility: Design.
 
 
 
 Daniel Jiménez Kaddour
 
-GitHub account:
+* GitHub account:
 
-Responsibility: Management.
+* Responsibility: Management.
 
 
 #Index#
