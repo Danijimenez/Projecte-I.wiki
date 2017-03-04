@@ -6,13 +6,19 @@ Raiden is a scrolling shooter arcade game where you normally controls a ship and
 
 -Resolution= 336 x 240 pixels.
 
--Singleplayer or 2 players co-op
+-Monitor orientation : vertical.
+
+-Singleplayer or 2 players co-op.
+
+-Gameplay : Joint.
 
 -Joystick 8-way.
 
 -2 buttons.
 
 -Amplified mono (sound).
+
+-Cabinet: Standard.
 
 
 -Genre, similar games, market positioning.
