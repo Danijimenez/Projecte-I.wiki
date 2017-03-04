@@ -1,6 +1,14 @@
 **Genre**
 
-Raiden is a scrolling shooter arcade game where you normally controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are true difficult but very addictive.
+Raiden is a scrolling shooter arcade game where you normally controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are true difficult and frenetic but very addictive.
+
+**Technical porfile**
+
+*Resolution= 336 x 240 pixels.
+*Players= 1 -2 players.
+*Joystick 8-way.
+*2 buttons.
+*Amplified mono (sound).
 
 
 -Genre, similar games, market positioning.
