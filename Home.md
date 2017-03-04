@@ -47,7 +47,7 @@ Victor Agrisuelas Pascual
 
 Daniel Jiménez Kaddour
 
-* GitHub account:
+* GitHub account:github.com/Danijimenez
 
 * Responsibility: Management.
 
