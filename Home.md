@@ -39,7 +39,7 @@ Oscar Hernández Gómez
  
 Victor Agrisuelas Pascual
 
-* GitHub account:
+* GitHub account: https://github.com/victoragri98
 
 * Responsibility: Design.
 
