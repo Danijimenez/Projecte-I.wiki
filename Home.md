@@ -23,7 +23,7 @@ In the year 2090, the Earth is being attacked by aliens known as the Cranassians
  
 Manel Mourelo Montero
 
-* GitHub account:
+* GitHub account: https://github.com/manelmourelo
 
 * Responsibility: Quality Assurance.
 
