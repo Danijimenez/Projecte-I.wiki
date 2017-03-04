@@ -3,6 +3,9 @@ connected to each other.
 
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Physical layout.
 
+###Level 1:
+Difficulty: 
+
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be raised,
 and what actions are fired for each event? It may be useful to break the objects down into
