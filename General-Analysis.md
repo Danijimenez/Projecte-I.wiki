@@ -6,7 +6,7 @@ Raiden is a scrolling shooter arcade game where you normally controls a ship and
 
 -Resolution= 336 x 240 pixels.
 
--Players= 1 -2 players.
+-Singleplayer or 2 players co-op
 
 -Joystick 8-way.
 
