@@ -54,7 +54,7 @@ Daniel Jiménez Kaddour
 
 #Index#
 
-- General Analysis
+- [[General Analysis]]
 
 
 - Design
