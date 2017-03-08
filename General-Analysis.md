@@ -1,6 +1,14 @@
 ***Genre***
 
-Raiden is a shoot'em up arcade game where you controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are true difficult and frenetic because there are thousands of enemies and projectiles that you need to avoid, but it's very addictive.
+Raiden is a scrolling shoot'em up arcade game where you controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are true difficult and frenetic because there are thousands of enemies and projectiles that you need to avoid, but it's very addictive.
+
+![Raiden screenshot](http://img2.game-oldies.com/sites/default/files/snaps/coin-op-arcade/raiden.png)
+
+Shoot 'em up is a videogame subgenre of the shooter games, where usually controls a spaceship and kills a huge amount of enemies. In this kind of games you need to be fast and memorize all the enemies abilities or movements for pass all the level. This genre was so popular between the 1985 and 1990 with games like Defenders, R-Type, Gradius and Raiden, this period was called the gold age of this subgenre. The first game of the genre was Spacewar but the most famous was Space Invaders.
+
+![Space Invaders](http://vrfocus.com/wp-content/uploads/2015/03/space_invaders.jpg)
+
+![R-Type](http://2.bp.blogspot.com/-wKkX_0qUoGE/T5iC_5d3ygI/AAAAAAAAB34/-DXy3-StkP8/s1600/R-Type-Boss-Level-One1.png)
 
 **Technical porfile**
 
