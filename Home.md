@@ -31,7 +31,7 @@ Manel Mourelo Montero
  
 Oscar Hernández Gómez
 
-* GitHub account:
+* GitHub account: https://github.com/OscarHernandezG
 
 * Responsibility: Code.
 
