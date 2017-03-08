@@ -38,3 +38,12 @@ Raiden was develop by Seibu Kaihatsu and distributed by Tecmo in Japan in septem
 -Amplified mono (sound).
 
 -Cabinet: Standard/Upright.
+
+# LINKS
+[Raiden Info](https://en.wikipedia.org/wiki/Raiden_(video_game))
+
+[Specs info](https://www.arcade-museum.com/game_detail.php?game_id=9244)
+
+[Photo Raiden](http://img2.game-oldies.com/sites/default/files/snaps/coin-op-arcade/raiden.png)
+
+[Shoot 'em up information](https://en.wikipedia.org/wiki/Shoot_%27em_up)
