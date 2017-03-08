@@ -10,11 +10,13 @@ Shoot 'em up is a videogame subgenre of the shooter games, where usually control
 
 ![Space Invaders](http://vrfocus.com/wp-content/uploads/2015/03/space_invaders.jpg)
 
-_Space Invaders_
+_**Space Invaders**_
 
 ![R-Type](http://2.bp.blogspot.com/-wKkX_0qUoGE/T5iC_5d3ygI/AAAAAAAAB34/-DXy3-StkP8/s1600/R-Type-Boss-Level-One1.png)
 
-_R-Type_
+_**R-Type**_
+
+Raiden was develop by Seibu Kaihatsu and distributed by Tecmo in Japan in september 1990. Raiden means lightning (Rai) and thunder (den) and it is set in 2090 where the aliens atacked the earth, but an allience create the Raiden Supersonic Attack Fighter which is the ship we control. This game in particular have 8 missions, and when you finish, you get onemillion points and restart the game but with more difficulty.
 
 # TECHICAL PROFILE
 
