@@ -57,14 +57,14 @@ Daniel Jiménez Kaddour
 - [[General Analysis]]
 
 
-- Design
+- [[Design]]
 
 
-- UI
+- [[UI]]
 
 
-- Audio
+- [[Audio]]
 
 
-- Art
+- [[Art]]
 
