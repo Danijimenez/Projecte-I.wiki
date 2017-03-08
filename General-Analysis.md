@@ -1,4 +1,4 @@
-*GENRE*
+# GENRE
 
 Raiden is a scrolling shoot'em up arcade game where you controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are true difficult and frenetic because there are thousands of enemies and projectiles that you need to avoid, but it's very addictive.
 
@@ -10,7 +10,7 @@ Shoot 'em up is a videogame subgenre of the shooter games, where usually control
 
 ![R-Type](http://2.bp.blogspot.com/-wKkX_0qUoGE/T5iC_5d3ygI/AAAAAAAAB34/-DXy3-StkP8/s1600/R-Type-Boss-Level-One1.png)
 
-*TECHICAL PROFILE*
+# TECHICAL PROFILE
 
 -Resolution= 336 x 240 pixels.
 
