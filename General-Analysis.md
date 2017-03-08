@@ -24,6 +24,8 @@ Raiden was develop by Seibu Kaihatsu and distributed by Tecmo in Japan in septem
 
 -Monitor orientation : vertical.
 
+-CRT (cathode ray tube): color.
+
 -Singleplayer or 2 players co-op.
 
 -Gameplay : Joint.
@@ -34,17 +36,4 @@ Raiden was develop by Seibu Kaihatsu and distributed by Tecmo in Japan in septem
 
 -Amplified mono (sound).
 
--Cabinet: Standard.
-
-
--Genre, similar games, market positioning.
--Raiden is an arcade vertical scrolling shooter, this kind of games are very frenetic and quick.
-
--Technical profile: hardware used (spu, memory), original resolution, fps, etc.
-
-
-
-
-
-
--History of the game: Original creators, versions, date of release, hardware, etc.
+-Cabinet: Standard/Upright.
