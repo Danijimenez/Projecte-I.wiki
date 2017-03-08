@@ -1,6 +1,6 @@
 # GENRE
 
-Raiden is a scrolling shoot'em up arcade game where you controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are true difficult and frenetic because there are thousands of enemies and projectiles that you need to avoid, but it's very addictive.
+Raiden is a scrolling shoot'em up arcade game where you controls a ship and kills other ships or aliens. The objective is to destroy all the enemies you see and pass all the levels of the game. This kind of games are trully difficult and frenetic because there are thousands of enemies and projectiles that you need to avoid, but it's very addictive.
 
 ![Raiden screenshot](http://img2.game-oldies.com/sites/default/files/snaps/coin-op-arcade/raiden.png)
 
@@ -16,7 +16,7 @@ _**Space Invaders**_
 
 _**R-Type**_
 
-Raiden was develop by Seibu Kaihatsu and distributed by Tecmo in Japan in september 1990. Raiden means lightning (Rai) and thunder (den) and it is set in 2090 where the aliens atacked the earth, but an allience create the Raiden Supersonic Attack Fighter which is the ship we control. This game in particular have 8 missions, and when you finish, you get onemillion points and restart the game but with more difficulty.
+Raiden was develop by Seibu Kaihatsu and distributed by Tecmo in Japan in september 1990. Raiden means lightning (Rai) and thunder (den) and it is set in 2090 where the aliens atacked the earth, but an alliance create the Raiden Supersonic Attack Fighter which is the ship we control. This game in particular have 8 missions, and when you finish, you get onemillion points and restart the game but with more difficulty.
 
 # TECHICAL PROFILE
 
