@@ -39,13 +39,18 @@ This are all the UI you can find when you play
 
 
 1.If you put 1 credit, you will see a message saying "INSERT COIN", but if you put more than one credit, you will see "PUSH 2P START" to start to play cooperative.
+
 2. All the lives.
+
 3. Your points. The same in the other side for the second player.
+
 4. The high score.
+
 5. Bombs.
+
 6. Your ship.
 
 
 ![](https://github.com/Danijimenez/Projecte-I/blob/master/UI/begining%20level%201%20UI.png?raw=true)
 
-
+All this images are screenshots of the game played in [this web](http://game-oldies.com/play-online/raiden-coin-op-arcade#)
