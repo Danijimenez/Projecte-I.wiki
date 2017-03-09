@@ -10,7 +10,7 @@ connected to each other.
 
 
 Difficulty: 
---------------------------------------
+
 - Gameplay
 
 The game starts easier than other shooters, but becomes more challenging very quickly. One thing about Raiden is that if you are hit and lose your upgrades, you can get some upgrades back if you react fast enough. One problem that you may have with the game is that the ship moves slowly, and your speed can't be upgraded.
