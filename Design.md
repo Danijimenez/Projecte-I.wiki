@@ -1,13 +1,16 @@
 - Narrative structure: Draw the plotline using a graph to show how major story events are
 connected to each other.
 
+
+
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Physical layout.
 
---------------------------------------
-###Level 1:
-Difficulty: 
 
---------------------------------------
+|   --------------------------------------
+|    ###Level 1:
+|    Difficulty: 
+|
+|   --------------------------------------
 - Gameplay
 
 The game starts easier than other shooters, but becomes more challenging very quickly. One thing about Raiden is that if you are hit and lose your upgrades, you can get some upgrades back if you react fast enough. One problem that you may have with the game is that the ship moves slowly, and your speed can't be upgraded.
