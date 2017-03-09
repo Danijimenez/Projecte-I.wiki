@@ -1,4 +1,4 @@
-All the imatges are saved here.
+All the imatges are saved [here.](https://github.com/Danijimenez/Projecte-I/tree/master/UI).
 
 
 
