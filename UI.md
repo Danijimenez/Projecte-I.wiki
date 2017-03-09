@@ -38,7 +38,7 @@ And here is the end of all the levels. You get 1.000.000 points and starts again
 This are all the UI you can find when you play
 
 
-1.If you put 1 credit, you will see a message saying "INSERT COIN", but if you put more than one credit, you will see "PUSH 2P START" to start to play cooperative.
+1. If you put 1 credit, you will see a message saying "INSERT COIN", but if you put more than one credit, you will see "PUSH 2P START" to start to play cooperative.
 
 2. All the lives.
 
