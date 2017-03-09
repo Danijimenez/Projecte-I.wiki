@@ -1,8 +1,9 @@
-All the imatges are saved [here.](https://github.com/Danijimenez/Projecte-I/tree/master/UI).
-
-
+All the imatges are saved [here](https://github.com/Danijimenez/Projecte-I/tree/master/UI).
 
 This is the intro of the game. When you start the game, an animation goes first and then goes this image that is scrolling up all the time.
+
+![](https://github.com/Danijimenez/Projecte-I/blob/master/UI/Animation%20screeshot.png?raw=true)
+![](https://github.com/Danijimenez/Projecte-I/blob/master/UI/Cover%20page.png?raw=true)
 
 If you don't press any button, you can see a video where shows different parts of the levels of the game with the logo of the game in the middle of each video. This are all the cutscenes.
 
