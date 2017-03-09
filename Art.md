@@ -1,3 +1,5 @@
+https://www.gamefaqs.com/arcade/584057-raiden/reviews/84204
+
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
 of the game.
 
