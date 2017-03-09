@@ -10,3 +10,7 @@ If you press enter, you see this menu where shows some high scores and the credi
 
 If you lost all your lives and credits, you will see a game over like this. After this you will see all the highscores and the "continue" menu, where you have 10 seconds to put more credits only if you want to play again, but if you don't, you will see the same video as if you hadn't pressed any button.
 
+Here is the stage clear. When you kills a boss, you will see how many points, collectables and bombs you get.
+
+And here is the end of all the levels. You get 1.000.000 points and starts again but with faster enemy bullets.
+
