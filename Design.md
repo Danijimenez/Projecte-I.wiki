@@ -7,6 +7,8 @@ connected to each other.
 
 --------------------------------------
 ###Level 1:
+
+
 Difficulty: 
 --------------------------------------
 - Gameplay
