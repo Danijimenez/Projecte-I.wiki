@@ -49,13 +49,3 @@ You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/
 All the stage 8 took place in a spaceship, which surface is mainly made of rock. In the middle of the stage you pass through a place that seems to be an altar. At the end of this level you destroy the spaceship boss and you go back to the place where stage 1 happens to play again all the stages.
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL8.png).
-
-
-
-- Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
-of the game.
-
-- Sprites: spritesheets as png th with transparency t you are going to use in the game for
-each different element.
-
-- Level art: Analysis of each level art and it’s tileset ready to be used as a png.
