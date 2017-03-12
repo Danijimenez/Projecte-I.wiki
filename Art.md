@@ -27,6 +27,10 @@ The third stage starts at the same port in which stage 2 takes place, but it lev
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl3.png).
 
+This fourth stage starts as we have said in a beach, but it takes place in some old ruins. This level ends in a place that seems to be a military area.
+
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl4.png).
+
 
 
 
