@@ -37,6 +37,10 @@ You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/
 
 This [tilemap](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl5-6pass.png) is a scene that takes place between stage five and six.
 
+From stage 6 to 8 the game takes place in the space. Stage 6 starts in the middle of the space, but it mainly takes place in a rocky planet. At the end of this level you are in an old ruin of the planet.
+
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl6.png).
+
 
 
 
