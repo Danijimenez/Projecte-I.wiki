@@ -7,6 +7,8 @@ http://www.mobygames.com/game/raiden/screenshots
 
 ##Sprites:##
 
+##Level art:##
+
 
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
 of the game.
