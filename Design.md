@@ -1,4 +1,6 @@
-- Narrative structure: The players starts in an aircraft carrier and its main objective is to reach the space to safe the worls from the invaders spaceships.
+- Narrative structure: 
+
+The players starts in an aircraft carrier, his mission is to exterminate the invader race breaking through the enemy defenses.To accomplish that the player must beat the bases on the Earth and space of the Cranassians. First,the player must defeat the five bases that control the Earth. Then, he will travell outside the Earth and destroy the remaining bases. Each base is harder to destroy, because enemies appear with more frequency.
 
 
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Physical layout.
@@ -7,8 +9,8 @@
 
 
 
-Difficulty: harder than ur mom
 
+ 
 - Gameplay:
 
 The game starts easier than other shooters, but becomes more challenging very quickly. One thing about Raiden is that if you are hit and lose your upgrades, you can get some other upgrades when you spawn. One problem that you may have with the game is that the ship moves slowly, and your speed can't be upgraded.
