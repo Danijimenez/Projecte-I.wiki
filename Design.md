@@ -9,10 +9,10 @@ All the test have been made with the normal shoot without powerups.
 
 All the names are not the original cause we have not found the origianl names of every enemy.
 
-![Cuadricula1]()
+![Cuadricula1](https://github.com/Danijimenez/Projecte-I/blob/master/Enemys1.png)
 
 
-![Cuadricula2]()
+![Cuadricula2](https://github.com/Danijimenez/Projecte-I/blob/master/Enemys2.png)
 
 
 
