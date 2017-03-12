@@ -35,6 +35,8 @@ The stage number 5 takes place in a military area that seems to be in the middle
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl5.png).
 
+This [tilemap](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl5-6pass.png) is a scene that takes place between stage five and six.
+
 
 
 
