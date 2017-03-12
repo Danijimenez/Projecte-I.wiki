@@ -23,6 +23,13 @@ During the second stage you go through a port. In the middle of this port you ca
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL2.png).
 
+The third stage starts at the same port in which stage 2 takes place, but it level mainly take place in the sea. In this sea you can find two aircraft carriers and different small isles where there are enemy turrets. This stages ends in a beach, where next stage will start.
+
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl3.png).
+
+
+
+
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
 of the game.
 
