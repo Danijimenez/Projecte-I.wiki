@@ -20,3 +20,5 @@ Upgrades are easy to pick up, they can be used without taking your concentration
 - Controls: 
 
 This game was originally controlled with 2 joysticks, one for each player, and 4 buttons, which are the normal shoot of each player and the bombs of each player. The joysticks and buttons were placed to make the players use de right hand for moving the spaceship and de left hand for using both types of shoot. In our opinion this doesn’t really affect the player, cause you could do the same actions with the opposite hand without making the game more difficult, think that makes that the difficulty is not affected by being a right-handed player or a left-handed player.
+
+![RaidenMachine](https://github.com/Danijimenez/Projecte-I/blob/master/RaidenMachine.jpg)
