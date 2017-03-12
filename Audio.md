@@ -2,7 +2,6 @@
 
 There are 4 main theme songs, each song is played i 2 diferent levels. In all boss fights the same track is played, same as the level clear track, which is played after defeating the boss. There are two more tracks, one for the name registration and another one for the continue screen.
 
-- [Continue Screen](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Continue-.ogg)
 
 - [Gallantry (Level 1 and 4)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Gallantry_Round_1-4_.ogg)
 
@@ -17,6 +16,8 @@ There are 4 main theme songs, each song is played i 2 diferent levels. In all bo
 - [Intermission (Level Clear)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Intermission_Round_Clear_.ogg)
 
 - [Name Registration](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Name_Registration.ogg)
+
+- [Continue Screen](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Continue-.ogg)
 
 ## FX: List of effects that the game use and the events that fire them
 
