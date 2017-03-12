@@ -7,6 +7,10 @@ http://www.mobygames.com/game/raiden/screenshots
 
 ##Sprites:##
 
+In order to get the sprites we used the program Paint.net to get them from screnshots taken on Mame emulator.
+
+You can check all of the sprites [here](https://github.com/Danijimenez/Projecte-I/tree/master/Raiden%20Sprites).
+
 ##Level art:##
 
 
