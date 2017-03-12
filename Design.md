@@ -25,7 +25,12 @@ This game was originally controlled with 2 joysticks, one for each player, and 4
 
 
 
-<hola>
+
+
+***
+gvgfgdfgdfg
+
+***
 
 
 
