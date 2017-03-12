@@ -26,13 +26,7 @@ This game was originally controlled with 2 joysticks, one for each player, and 4
 
 
 
-- Red PowerUp: Upgrade to the Vulcan firepower.
-- Blue PowerUp: Upgrade to the Laser firepower.
-- M: Obtain the Nuclear missile.
-- H: Obtain the Homing missile.
-- 1-UP: Gives an extra life.
-- P: Maximizes weapon to full power.
-- B: Gives an extra bomb.
-- Medal: Gives a score of 300 points.
-- Miclus: Gives a score of 3000 points.
-- Fairy: Gives 10,000 points and restores the powers once.
+
+
+
+
