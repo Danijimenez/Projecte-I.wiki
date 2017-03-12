@@ -15,7 +15,7 @@ You can check all of the sprites [here](https://github.com/Danijimenez/Projecte-
 
 In our tilemaps you can find some black holes. This holes are places that are not painted cause during the game they are were some sprites goes.
 
-At the beginning of the game you start on an aircraft carrier in the middle of the see and you go to a beach were you start playing. In a few seconds you pass from the beach to a countryside were all the stage 1 take place. During this level you pass through many farms and rivers until you arrive to the final boss that is in a place full of sand and rail tracks.
+At the beginning of the game you start on an aircraft carrier in the middle of the see and you go to a beach were you start playing. In a few seconds you pass from the beach to a countryside, were all the stage 1 take place. During this level you pass through many farms and rivers until you arrive to the final boss, that is in a place full of sand and rail tracks.
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL1.png).
 
