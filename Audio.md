@@ -1,21 +1,21 @@
-- Music: List of music tracks per level used in the game, including UI screens
+## Music: List of music tracks per level used in the game, including UI screens
 
-[Continue Screen](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Continue-.ogg)
+-[Continue Screen](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Continue-.ogg)
 
-[Gallantry (Level 1 and 4)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Gallantry_Round_1-4_.ogg)
+-[Gallantry (Level 1 and 4)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Gallantry_Round_1-4_.ogg)
 
-[Lightning War  (Level 2 and7)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Lightning_War_Round_2-7_.ogg)
+-[Lightning War  (Level 2 and7)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Lightning_War_Round_2-7_.ogg)
 
-[Tumble (Level 3 and 6)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Rough_Tumble_Round_3-6_.ogg)
+-[Tumble (Level 3 and 6)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Rough_Tumble_Round_3-6_.ogg)
 
-[Fighting Thunder (Level 5 and 8)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Fighting_Thunder_Round_5-8_.ogg)
+-[Fighting Thunder (Level 5 and 8)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Fighting_Thunder_Round_5-8_.ogg)
 
-[Go to Blazes Boss (Boss battles)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Go_to_Blazes_Boss_.ogg)
+-[Go to Blazes (Boss battles)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Go_to_Blazes_Boss_.ogg)
 
-[Intermission Round Clear](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Intermission_Round_Clear_.ogg)
+-[Intermission (Level Clear)](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Intermission_Round_Clear_.ogg)
 
-[Name Registration](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Name_Registration.ogg)
+-[Name Registration](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Name_Registration.ogg)
 
-- FX: List of effects that the game use and the events that fire them
+## FX: List of effects that the game use and the events that fire them
 
-- Link to all the files in wav and ogg format
+## Link to all the files in wav and ogg format
