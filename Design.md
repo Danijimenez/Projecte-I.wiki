@@ -1,15 +1,13 @@
-- Narrative structure: Draw the plotline using a graph to show how major story events are
-connected to each other.
-
+- Narrative structure: The players starts in an aircraft carrier and its main objective is to reach the space to safe the worls from the invaders spaceships.
 
 
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Physical layout.
 
 --------------------------------------
-###Level 1:
 
 
-Difficulty: 
+
+Difficulty: harder than ur mom
 
 - Gameplay:
 
