@@ -1,4 +1,6 @@
-## Music: List of music tracks per level used in the game, including UI screens
+## Music
+
+There are 4 main theme songs, each song is played i 2 diferent levels. In all boss fights the same track is played, same as the level clear track, which is played after defeating the boss. There are two more tracks, one for the name registration and another one for the continue screen.
 
 - [Continue Screen](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden_-_Continue-.ogg)
 
