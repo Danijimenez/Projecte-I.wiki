@@ -19,6 +19,10 @@ At the beginning of the game you start on an aircraft carrier in the middle of t
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl1.png).
 
+During the second stage you go through a port. In the middle of this port you can find a huge park with a fountain.
+
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL2.png).
+
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
 of the game.
 
