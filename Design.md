@@ -35,14 +35,3 @@ gvgfgdfgdfg
 ***
 
 
-Group 4 Name:	MODVelop
-Management	Daniel Jiménez Kaddour
-Art/Design	Victor Agrisuelas Pascual
-Code	Oscar Hernandez Gomez
-QA	Manel Mourelo Montero
-Github link:	https://github.com/manelmourelo/MODVelop
-Trello link:	https://trello.com/b/Dvqxv8rz/projecte-i
-Games Pref:	GunBird, Raiden, Commando
-
-
-
