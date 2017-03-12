@@ -3,7 +3,11 @@
 The players starts in an aircraft carrier, his mission is to exterminate the invader race breaking through the enemy defenses.To accomplish that the player must beat the bases on the Earth and space of the Cranassians. First,the player must defeat the five bases that control the Earth. Then, he will travell outside the Earth and destroy the remaining bases. Each base is harder to destroy, because enemies appear with more frequency.
 
 
-- Analysis of each level: difficulty, items / powerups, enemies / bosses. Physical layout.
+- Analysis of the game:
+
+All the test have been made with the normal shoot without powerups.
+
+All the names are not the original cause we haven't found the origianl names of every enemy.
 
 
 
