@@ -17,7 +17,7 @@ In our tilemaps you can find some black holes. This holes are places that are no
 
 At the beginning of the game you start on an aircraft carrier in the middle of the see and you go to a beach were you start playing. In a few seconds you pass from the beach to a countryside were all the stage 1 take place. During this level you pass through many farms and rivers until you arrive to the final boss that is in a place full of sand and rail tracks.
 
-You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl1.png).
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL1.png).
 
 During the second stage you go through a port. In the middle of this port you can find a huge park with a fountain.
 
@@ -25,25 +25,27 @@ You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/
 
 The third stage starts at the same port in which stage 2 takes place, but it level mainly take place in the sea. In this sea you can find two aircraft carriers and different small isles where there are enemy turrets. This stages ends in a beach, where next stage will start.
 
-You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl3.png).
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL3.png).
 
 This fourth stage starts as we have said in a beach, but it takes place in some old ruins. This level ends in a place that seems to be a military area.
 
-You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl4.png).
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL4.png).
 
 The stage number 5 takes place in a military area that seems to be in the middle of the sea. In this stage you can see many rail tracks. And it ends flying through a place that seems to be the same where stage 2 takes place.
 
-You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl5.png).
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL5.png).
 
-This [tilemap](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl5-6pass.png) is a scene that takes place between stage five and six.
+This [tilemap](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL5-6-Pass.png) is a scene that takes place between stage five and six.
 
 From stage 6 to 8 the game takes place in the space. Stage 6 starts in the middle of the space, but it mainly takes place in a rocky planet. At the end of this level you are in an old ruin of the planet.
 
-You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl6.png).
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL6.png).
 
 
-
-
+//Nivel 7//
+https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL7.png
+//Nivel 8//
+https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL8.png
 
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
 of the game.
