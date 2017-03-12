@@ -46,9 +46,11 @@ All the stage 7 took place in the space. During the trip through the space you p
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL7.png).
 
+All the stage 8 took place in a spaceship, which surface is mainly made of rock. In the middle of the stage you pass through a place that seems to be an altar. At the end of this level you destroy the spaceship boss and you go back to the place where stage 1 happens to play again all the stages.
 
-//Nivel 8//
-https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL8.png
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL8.png).
+
+
 
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art
 of the game.
