@@ -21,6 +21,6 @@ There are 4 main theme songs, each song is played i 2 diferent levels. In all bo
 
 ## FX
 
-- [Here](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden%20Sound%20Effects.ogg) we can find all the soun effects in the game. 
+- [Here](https://github.com/Danijimenez/Projecte-I/blob/master/Music%20Raiden/Raiden%20Sound%20Effects.ogg) we can find all the Sound Effects in the game. 
 
 
