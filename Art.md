@@ -31,6 +31,11 @@ This fourth stage starts as we have said in a beach, but it takes place in some 
 
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl4.png).
 
+The stage number 5 takes place in a military area that seems to be in the middle of the sea. In this stage you can see many rail tracks. And it ends flying through a place that seems to be the same where stage 2 takes place.
+
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/Tilemaplvl5.png).
+
+
 
 
 
