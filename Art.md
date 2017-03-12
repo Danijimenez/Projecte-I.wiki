@@ -2,8 +2,6 @@
 
 In this game, you can see that the art mood is sci-fi. You can see that it is set in an actual war, but your ship and enemies are more futuristic than the environment. The graphics aren't the best at this period but are trully detailed. 
 
-https://www.gamefaqs.com/arcade/584057-raiden/reviews/84204
-http://www.mobygames.com/game/raiden/screenshots
 
 ##Sprites:##
 
