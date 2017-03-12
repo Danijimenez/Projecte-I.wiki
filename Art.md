@@ -42,7 +42,10 @@ From stage 6 to 8 the game takes place in the space. Stage 6 starts in the middl
 You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL6.png).
 
 
-//Nivel 7//
+All the stage 7 took place in the space. During the trip through the space you pass above an alien space station. Where you can find many enemies in the pipes.
+
+You can check the map of this [stage](https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL7.png).
+
 https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL7.png
 //Nivel 8//
 https://github.com/Danijimenez/Projecte-I/blob/master/TileMaps/TileMap-LvL8.png
