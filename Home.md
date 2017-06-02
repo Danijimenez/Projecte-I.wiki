@@ -1,4 +1,4 @@
-#Game Title#
+#Game Title
 
  ![Raiden](https://github.com/Danijimenez/Projecte-I/blob/master/raidengrande.png)
 
@@ -18,7 +18,7 @@ In the year 2090, the Earth is being attacked by aliens known as the Cranassians
 
 
 
-#Members of the Group:#
+#Members of the Group:
 
  
 Manel Mourelo Montero
@@ -52,7 +52,7 @@ Daniel Jiménez Kaddour
 * Responsibility: Management.
 
 
-#Index#
+#Index
 
 - [[General Analysis]]
 
